@@ -9,3 +9,4 @@ The following features and bug fixes are planned and being developed:
 - Deep integration with SuRF as an alternative to replace bloom filters completely
 - Refactor the iterator code to make it more maintainable
 - Clean up the repo to remove unnecessary files
+- Sync the code updates from LevelDB
