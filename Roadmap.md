@@ -10,3 +10,4 @@ The following features and bug fixes are planned and being developed:
 - Refactor the iterator code to make it more maintainable
 - Clean up the repo to remove unnecessary files
 - Sync the code updates from LevelDB
+- Create doxygen documentation and serve online
