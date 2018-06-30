@@ -1,4 +1,4 @@
-The following features and bug fixes are planned and being developed:
+The following features and bug fixes are planned and under the development:
 
 - Replace Automake build system with the CMake build system [under development]
 - Hook the clang-format to have a consistent coding style
