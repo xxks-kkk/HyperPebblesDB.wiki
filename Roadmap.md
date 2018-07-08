@@ -12,3 +12,4 @@ The following features and bug fixes are planned and under the development:
 - Sync the code updates from LevelDB
 - Create doxygen documentation and serve online
 - Add a test case to verify the installation (e.g. hook a test script to invoke db functions)
+- Fix warning messages
